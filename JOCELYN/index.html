@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PAEC · Artesanías Otomí</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="estilos.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">PAEC<span>.</span></div>
+    <button class="nav-toggle" id="toggle"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-numero" aria-hidden="true">01</div>
+    <div class="hero-linea-v" aria-hidden="true"></div>
+
+    <div class="hero-left">
+      <p class="hero-tag">— Región Otomí / Edo. México</p>
+      <h1 class="hero-h1">
+        <span class="h1-grande">OCOXAL</span>
+        <span class="h1-small">artesanías que<br>cuentan el bosque</span>
+      </h1>
+      <p class="hero-desc">Proyecto Aula Escuela Comunidad · Preservando técnicas ancestrales de tejido en hojas de ocote del pueblo otomí del Estado de México.</p>
+      <div class="hero-actions">
+        <a href="#galeria" class="btn-dark">Ver Galería</a>
+        <a href="#proceso" class="btn-ghost">El Proceso →</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-img-box">
+        <!--
+        -->
+        <img src="imagenes/h1.jpg" alt="Artesanía Ocoxal" onerror="this.style.display='none'"/>
+        <div class="h1-img-ph"><p>IMAGEN PRINCIPAL</p></div>
+        <div class="hero-img-label">Ocoxal / Otomí</div>
+      </div>
+      <div class="hero-stat-box">
+        <div class="stat"><span class="stat-n">100%</span><span class="stat-l">Hecho a mano</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">Otomí</span><span class="stat-l">Tradición viva</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA (ahora con 2 piezas) -->
+  <section class="galeria" id="galeria">
+    <div class="galeria-header">
+      <div class="galeria-titulo-wrap">
+        <span class="seccion-num">02</span>
+        <h2 class="seccion-h2">GALERÍA<br><em>DE PIEZAS</em></h2>
+      </div>
+      <p class="galeria-desc">Cada artesanía es única. Elaboradas a mano con hojas de ocote recolectadas en los bosques del Estado de México.</p>
+    </div>
+
+    <div class="galeria-grid">
+
+      <!-- Pieza 1: Cesta Tradicional -->
+      <div class="pieza pieza-grande">
+        <div class="pieza-img">
+          <!--
+          -->
+          <img src="imagenes/h2.jpg" alt="Cesta Tradicional" onerror="this.style.display='none'"/>
+          <div class="h2-ph"><span>01</span></div>
+        </div>
+        <div class="pieza-info">
+          <span class="pieza-cat">Tejido · Ocoxal</span>
+          <h3>Cesta Tradicional</h3>
+          <p>Tejida con tiras de hojas de ocote secas siguiendo patrones geométricos ancestrales de la comunidad otomí.</p>
+        </div>
+      </div>
+
+      <!-- Pieza 2: Figura Decorativa -->
+      <div class="pieza">
+        <div class="pieza-img">
+          <!--
+          -->
+          <img src="imagenes/h3.jpg" alt="Figura Decorativa" onerror="this.style.display='none'"/>
+          <div class="h3-ph"><span>02</span></div>
+        </div>
+        <div class="pieza-info">
+          <span class="pieza-cat">Escultura · Natural</span>
+          <h3>Figura Decorativa</h3>
+          <p>Modelada con ocoxal y pigmentos naturales, representa fauna local de la región serrana.</p>
+        </div>
+      </div>
+
+      <!-- Las piezas "Adorno Ceremonial" y "Miniatura Otomí" han sido eliminadas según la solicitud -->
+
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section class="proceso" id="proceso">
+    <div class="proceso-inner">
+
+      <div class="proceso-left">
+        <span class="seccion-num claro">03</span>
+        <h2 class="seccion-h2 claro">EL ARTE<br><em>DEL OCOXAL</em></h2>
+        <div class="proceso-steps">
+          <div class="step">
+            <div class="step-num">I</div>
+            <div class="step-text">
+              <strong>Recolección</strong>
+              <p>Las hojas de ocote (<em>Pinus montezumae</em>) se recolectan en los bosques del Estado de México durante la temporada seca.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">II</div>
+            <div class="step-text">
+              <strong>Preparación</strong>
+              <p>Se seleccionan, humedecen y preparan las tiras para hacerlas flexibles y trabajables antes del tejido.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">III</div>
+            <div class="step-text">
+              <strong>Tejido</strong>
+              <p>Los artesanos otomíes trenzan con habilidad cada pieza, transmitiendo patrones y técnicas de generación en generación.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proceso-right">
+        <div class="proceso-img-wrap">
+          <!--
+          -->
+          <img src="imagenes/h6.jpg" alt="Proceso de elaboración" onerror="this.style.display='none'"/>
+          <div class="h6-ph"><p>IMAGEN PROCESO</p></div>
+        </div>
+        <div class="proceso-img-wrap segundo">
+          <!--
+          -->
+          <img src="imagenes/h7.jpg" alt="Comunidad Otomí" onerror="this.style.display='none'"/>
+          <div class="h7-ph"><p>IMAGEN COMUNIDAD</p></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="contacto-top">
+      <span class="seccion-num">04</span>
+      <h2 class="seccion-h2">CONTÁCTANOS</h2>
+    </div>
+    <div class="contacto-grid">
+      <div class="contacto-texto">
+        <p>¿Quieres saber más sobre el proyecto o adquirir una artesanía? Escríbenos, con gusto te atendemos.</p>
+        <div class="contacto-lineas">
+          <div class="c-linea"><span>Correo</span><strong>contacto@proyectopaec.mx</strong></div>
+          <div class="c-linea"><span>Ubicación</span><strong>Estado de México, México</strong></div>
+          <div class="c-linea"><span>Proyecto</span><strong>Aula Escuela Comunidad</strong></div>
+        </div>
+      </div>
+      <form class="contacto-form" novalidate>
+        <div class="f-row">
+          <div class="f-campo">
+            <label>Nombre</label>
+            <input type="text" placeholder="Tu nombre"/>
+          </div>
+          <div class="f-campo">
+            <label>Correo</label>
+            <input type="email" placeholder="tu@correo.com"/>
+          </div>
+        </div>
+        <div class="f-campo">
+          <label>Mensaje</label>
+          <textarea rows="5" placeholder="Escribe aquí..."></textarea>
+        </div>
+        <button type="submit">ENVIAR MENSAJE →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">PAEC<span>.</span></div>
+      <p>Proyecto Aula Escuela Comunidad · Artesanías Otomí del Estado de México</p>
+    </div>
+    <div class="footer-bottom">
+      <!-- ★ CRÉDITO ★ -->
+      <div class="footer-credito">
+        <span>Página creada por</span>
+        <strong>Jocelyn Cecilia Carmona Chiquillo</strong>
+      </div>
+      <p class="footer-copy">© 2026 Proyecto PAEC</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('toggle');
+    const links  = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+      toggle.classList.toggle('x');
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.classList.remove('x');
+    }));
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 50));
+  </script>
+</body>
+</html>
